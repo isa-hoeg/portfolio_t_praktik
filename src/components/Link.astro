@@ -1,24 +1,37 @@
 ---
 // Henter parametrene fra Astro.props
-const { href="#", target="_self", variant= "textlink", size = "default" } = Astro.props; 
- 
+const { href="#", target="_self", variant="textlink", size="standard"} = Astro.props; 
+
 //Definer den styling (Tailwind classes, der gør sig gældende for alle links
-const linkStyling = ""; 
- 
+const linkStyling = "bg-white/20 backdrop-blur-lg border border-white/50 text-[#dbe6cf] font-display px-4 py-2 rounded-xl shadow-lg transition-shadow duration-300 hover:text-primary hover:shadow-xl hover:scale-110 transition-transform";
+// bg-white/30 → hvid baggrund med 30% opacity.
+// backdrop-blur-md → slører baggrunden bag knappen (glass-effekten).
+// border border-white/40 → en let transparent border.
+// rounded-xl → afrundede hjørner.
+
 //Definer den styling (Tailwind classes), der gør sig gældende for de forskellige varianter 
+
 const variantClasses = {
-"textlink": "underline text-blue-500", /* text-primary-500 */
-"primary": "inline-block border-2 px-16 py-4 border-black", /* border-primary-500 */
-"secondary": "inline-block border-2 px-16 py-4 border-blue-500" /* border-secondary-500 */
+
+"primary": "font-display",
+
+"secondary": "font-medium"
+
 };
  
 //Definer den styling (Tailwind classes), der gør sig gældende for de forskelligeog størrelser.
+
 const sizeClasses = {
-"default": "text-default", 
-"large": "text-4xl",
-"medium": "text-xl",
-"small": "text-large"
+
+"large": "text-ml lg:text-xl",
+
+"medium": "text-xs lg:text-xl",
+
+"small": "text-xs lg:text-sm",
+
 };
 ---
-<!--Sæt classes for den pågældende knap sammen ved hjælp af Astros class:list -->
+
+
 <a href={href} target={target} class:list={[linkStyling, variantClasses[variant], sizeClasses[size]]}><slot /></a>
+

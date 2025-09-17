@@ -1,0 +1,23 @@
+---
+
+const { tal, titel, firma, periode, jobtype } = Astro.props; 
+---
+<div class="grid grid-cols-2 lg:grid grid-cols-4 gap-25 lg:items-start py-2 m-4">
+  <!-- Nummer --> 
+  <div class="intersect:animate-fade-right intersect:duration-3000 text-5xl lg:text-6xl underline text-[#3d3131] col-span-1 hover:scale-120 transition-transform duration-300">
+    <span class="font-display">{tal ? tal.toString().padStart(2, "0"):""}</span>
+       
+  </div> 
+
+  <!-- Indhold -->
+<div class="col-span-3">
+    <h3 class="font-display text-[#3d3131] text-[15px]">{titel}</h3>
+     <p class="text-xs lg:text-[15px] font-paragraph text-[#3d3131]">{periode}</p>
+    <p class="text-xs lg:text-base lg:mr-10 font-paragraph text-[#3d3131]">{firma}, {jobtype}</p>
+  </div>
+</div> 
+
+
+
+
+

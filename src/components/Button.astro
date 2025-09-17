@@ -1,22 +1,40 @@
 ---
 // Henter parametrene fra Astro.props
+
 const { variant= "primary", size = "medium" } = Astro.props; 
- 
-//Definer den styling (Tailwind classes, der gør sig gældende for alle knapper)
-const buttonStyling = "border-2 px-16 py-4"; 
- 
+
+//Definer den styling (Tailwind classes, der gør sig gældende for alle knapper
+
+const buttonStyling = "bg-white/30 backdrop-blur-lg border border-white/40 text-black px-4 py-3 rounded-xl shadow-lg transition-shadow duration-300 hover:shadow-xl ";
+
+
 //Definer den styling (Tailwind classes), der gør sig gældende for de forskellige varianter 
+
 const variantClasses = {
-"primary": "border-black hover:bg-black hover:text-white hover:-skew-x-12 transition-all duration-700", /* border-primary-500 */
-"secondary": "border-blue-500 hover:bg-blue-500 hover:border-blue-200" /* border-secondary-500 */
+
+"primary": "font-display",
+
+"secondary": "font-medium"
+
 };
  
 //Definer den styling (Tailwind classes), der gør sig gældende for de forskelligeog størrelser.
+
 const sizeClasses = {
-"large": "text-4xl",
-"medium": "text-xl",
-"small": "text-large"
+
+"large": "text-ml",
+
+"medium": "text-sm",
+
+"small": "text-xs"
+
 };
 ---
-<!--Sæt classes for den pågældende knap sammen ved hjælp af Astros class:list -->
+
 <button class:list={[buttonStyling, variantClasses[variant], sizeClasses[size]]}><slot /></button>
+<!-- <div>
+    <button class="border-2 border-black"><slot /></button>
+</div> -->
+
+
+

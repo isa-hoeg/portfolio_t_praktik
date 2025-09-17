@@ -6,10 +6,183 @@ import thumbsup from "../assets/images/thumbsup.png";
 import Heading from "../components/Heading.astro";
 import Text from "../components/Text.astro";
 import Button from "../components/Button.astro";
+import Cv from "../components/Cv.astro";
+import Skills from "../components/Skills.astro";
 ---
 <MainLayout title="Titel">
-	<main class="container mx-auto p-4">
-		<Heading htmlheading="h1">Lav noget flot!</Heading>
-        <Text teksttype="brødtekst">Så bliver Anders glad:-)</Text>
-	</main>
+  <section class="mx-auto max-w-screen-lg grid grid-cols-12 px-4 gap-y-0 py-10 lg:py-30">
+    
+    <!-- Tekstgrid -->
+    <div class="col-span-7 grid grid-cols-8 grid-rows-[auto_auto_auto_1fr_auto] lg:pt-10">
+      <Heading htmlheading="h2" size="medium" font="h2" stylingclasses="col-start-2 col-span-6">
+        Isabella
+      </Heading>
+
+      <Heading htmlheading="h4" size="xsmall" font="h4" stylingclasses="col-start-2 col-span-7 -mt-2 lg:-mt-6">
+        Jeres nye praktikant
+      </Heading>
+
+      <Heading htmlheading="h2" size="medium" font="h2" stylingclasses="col-start-6 lg:col-start-7 col-span-3 -mt-2 lg:-mt-10">
+        Hoeg
+      </Heading>
+
+      <Heading htmlheading="h2" size="medium" font="h2" stylingclasses="col-start-2 col-span-7 -mt-4 lg:-mt-18">
+        Hansen
+      </Heading>
+
+      <Heading htmlheading="h4" size="xsmall" font="h4" stylingclasses="col-start-5 lg:col-start-6 col-span-3 -mt-12 lg:-mt-24">
+        i 2026?
+      </Heading>
+
+      <!-- Knap: bliver på bundlinjen -->
+      <div class="col-span-8 col-start-1 lg:col-start-3 flex justify-center self-end">
+        <Link href="https://www.linkedin.com/in/isabella-hoeg-hansen-563518239/" 
+              target="_blank" 
+              variant="primary" 
+              size="medium">
+          Find mig her!
+        </Link>
+      </div>
+    </div>
+
+    <!-- Billedet fylder resten af pladsen -->
+    <img 
+      src="/mig.png" 
+      alt="Instant pic" 
+      class="pl-2 col-span-5 row-start-1 w-full max-w-full h-auto filter transition duration-300 hover:scale-110"
+    >
+  </section>
+  <section class="mx-auto max-w-screen-lg grid grid-cols-12 px-4 gap-y-0 py-20">
+<Heading htmlheading="h3" size="small_light" font="h3_light" stylingclasses="col-start-2 lg:col-start-1 col-span-8 -mt-12 lg:-mt-24">
+        Kort og godt:
+      </Heading>
+	   <Heading htmlheading="h4" size="xsmall" font="h4" stylingclasses=" col-start-2 lg:col-start-1 col-span-3 -mt-4 lg:-mt-10 pb-5">
+        Hvem er jeg?  
+      </Heading>
+	    <Text teksttype="Light" stylingclasses="col-start-2 lg:col-start-1 col-span-10 lg:col-span-8 pb-5">Jeg studerer multimediedesign på Erhvervsakademi København (tidl. KEA) og er netop startet på 3. semester med fokus på Digital Design.
+			Jeg søger en ulønnet praktikplads i 10 uger i perioden fra 19. januar til 23. marts 2026.
+		</Text>
+ 		<Text teksttype="Light" stylingclasses="col-start-2 lg:col-start-1 col-span-10 lg:col-span-8 pb-5">
+		Jeg er kreativ, engageret og detaljeorienteret og brænder for at skabe brugervenlige og æstetiske løsninger, hvor UI og UX går hånd i hånd.</Text>
+		<Text teksttype="Light" stylingclasses="col-start-2 lg:col-start-1 col-span-10 lg:col-span-8">Gennem de sidste 1,5 år har jeg arbejdet med cases, hvor jeg har indsamlet og analyseret data om brugeradfærd, udviklet wireframes, skitser og interaktive prototyper, samt arbejdet med konceptudvikling, design af brugergrænseflader og designsystemer.
+		Det har givet mig en solid forståelse for hele designprocessen – fra idé til færdigt koncept, og jeg er særligt blevet glad for at arbejde i Figma, hvor jeg kan skabe klare visuelle identiteter og intuitive brugeroplevelser.</Text>
+		 <Heading htmlheading="h4" size="xsmall" font="h4" stylingclasses="lg:ml-40 col-start-7 col-span-5 lg:col-start-9 lg:col-span-4 mt-6 lg:-mt-40">
+        Må jeg være med på holdet som jeres praktikant?<br>- Isabella  
+      </Heading>
+  </section>
+<section class="bg-[url(/linear_bg.png)] bg-cover intersect:animate-fade-right intersect:duration-3000">
+	<div class="mx-auto max-w-screen-lg grid grid-cols-12 px-4 gap-y-0 pt-10 lg:pt-20">
+		<Heading htmlheading="h3" size="small_dark" font="h3_dark" stylingclasses="col-start-3 col-span-8">
+        Erfaring og
+      </Heading>
+		<Heading htmlheading="h3" size="small_dark" font="h3_dark" stylingclasses="col-start-6 col-span-8 lg:-mt-5">
+       Kompetencer:
+      </Heading>
+	</div>
+<section class="intersect:animate-fade-right intersect:duration-3000">
+  <section id="cv" class="container mx-auto lg:grid grid-cols-2">
+    <div class=" ml-25 lg:ml-40 my-10">
+    <Cv tal={1} titel="Blomsterbinder" firma="Blomsterhjørnet" jobtype="deltid" periode="2017-2018" />
+    <Cv tal={2} titel="Butiksassistent" firma="Søstrene Grene" jobtype="deltid" periode="2018-2020" />
+    <Cv tal={3} titel="Butiksassistent" firma="Matas" jobtype="deltid" periode="2020-2021" />
+    <Cv tal={4} titel="Retsbud/assistent" firma="Københavns Byret" jobtype="fuldtid" periode="2021-2022" />
+    <Cv tal={5} titel="Tjener" firma="StudentCrew" jobtype="kontrakt" periode="2021-2022" />
+    <Cv tal={6} titel="Værtinde" firma="Royal Arena" jobtype="deltid" periode="2021-2025" />
+    <Cv tal={7} titel="Rejseleder" firma="Spies Rejser" jobtype="fuldtid" periode="2022-2023" />
+    <Cv tal={8} titel="Studentermedhjælper" firma="Københavns Byret" jobtype="deltid" periode="2023-i dag" />
+    <Cv tal={9} titel="Kontrollør" firma="Wellsys Security" jobtype="deltid" periode="2023-i dag" />
+    <Cv tal={10} titel="Tjener" firma="Radisson Blu" jobtype="kontrakt" periode="2024-i dag" />
+   </div>
+  <div class="bg-[url(/baggrund.webp)] bg-cover p-10">
+    <div class="bg-[#EEF6E7] border border-black rounded-sm px-8 py-5 m-2 mb-15">
+      <div class="flex items-center gap-10 p-3 intersect:animate-fade-left intersect:duration-3000">
+      <img class="w-18 rounded-full z-40 relative" src="/mig.png" alt="Isabella" />
+        <div>
+        <Heading htmlheading="h3" size="xxsmall" font="h3_dark">Min værktøjskasse:</Heading> 
+        <Heading htmlheading="h4" size="3x-small" font="h4">Isabella Hoeg Hansen</Heading> 
+
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-center intersect:animate-fade-left intersect:duration-3000">
+      <Skills program="Figma" description="UI/UX designværktøj til prototyper, wireframes og samarbejde i realtid.">
+        <svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+      </Skills>
+
+      <Skills program="Adobe Illustrator" description="Vektorgrafikprogram til logoer, illustrationer og ikoner."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Astro" description="Frontend-framework til statiske sites med komponentbaseret opbygning."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Adobe Premiere Pro" description="Professionel videoredigering til klipning og postproduktion."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Visual Studio Code" description="Kode-editor med extensions, IntelliSense og Git-integration."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="GitHub" description="Platform til versionskontrol, kodehosting og samarbejde på projekter."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Microsoft Office" description="Kontorpakke med Word, Excel, PowerPoint og Outlook."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Canva" description="Online designværktøj til grafisk design, sociale medier og præsentationer."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="ww-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Adobe After Effects" description="Software til motion graphics, animationer og visuelle effekter."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      <Skills program="Tailwind CSS" description="Hurtig, fleksibel styling med klasser direkte i HTML."><svg slot="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+          stroke-width="1.5" stroke="currentColor" class="w-5 h-5"> <path stroke-linecap="round" stroke-linejoin="round"
+          d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg></Skills>
+      </div>
+    </div>
+    
+  
+    <div class="bg-[#EEF6E7] border border-black rounded-sm px-8 py-5 m-2">
+      <img class="w-70 mx-auto p-3 intersect:animate-fade-left intersect:duration-3000" src="/grafisk_designer.webp" alt="grafisk designer" />
+      <Heading htmlheading="h4" size="xsmall" font="display" stylingclasses="text-center">Kontaktoplysninger</Heading>
+        <div class="flex flex-col gap-5 m-8 ">
+          <Link href="tel:27648808" variant="primary" size="small" class="flex items-center gap-2 ">
+            <img class="w-5 h-5 inline-block intersect:animate-fade-right intersect:duration-3000" src="/phone.svg" alt="telefon-ikon" />
+            <span class="p-2">27 64 88 08</span>
+          </Link>
+
+          <Link href="mailto:isabellahoeghansen@gmail.com" variant="primary" size="small" class="flex items-center gap-2">
+            <img class="w-5 h-5 inline-block intersect:animate-fade-right intersect:duration-3000 delay-100" src="/mail.svg" alt="mail-ikon" />
+            <span class="p-2">isabellahoeghansen@gmail.com</span>
+          </Link>
+
+          <Link href="https://www.facebook.com/?ref=logo" variant="primary" size="small" class="flex items-center gap-2">
+            <img class="w-5 h-5 inline-block intersect:animate-fade-right intersect:duration-3000 delay-200" src="/fb.svg" alt="facebook-ikon" />
+            <span class="p-2">Isabella Hoeg Hansen</span>
+          </Link>
+
+          <Link href="https://www.linkedin.com/in/isabella-hoeg-hansen-563518239/" target="_blank" variant="primary" size="small" class="flex items-center gap-2">
+            <img class="w-5 h-5 inline-block intersect:animate-fade-right intersect:duration-3000 delay-300" src="/linkedin.svg" alt="linkedin-ikon" />
+            <span class="p-2">LinkedIn</span>
+          </Link>
+        </div>
+</div>
+
+      </div>
+</section>
+
+
+
+
+
+</section>
 </MainLayout>
